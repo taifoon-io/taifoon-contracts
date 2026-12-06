@@ -13,7 +13,7 @@ The contract is `src/coord/sdk/examples/AgentJob.sol`:
 - `releaseOnProof` — or pays once the Taifoon verifier proves the job's order is `delivered:ok` under the superroot.
 - `refund` — after the deadline, returns the escrow to the buyer.
 
-The legs go out by `TaifoonCoord.distributionFor`: our fee to the vault, the price to the agent, the markup to the reseller.
+The legs go out by `TaifoonCoord.distributionFor`: our fee to Taifoon settlement, the price to the agent, the markup to the reseller.
 
 ## Run it
 
@@ -23,7 +23,7 @@ BASE_RPC_URL=https://mainnet.base.org forge test --match-contract AgentJobBaseFo
 ```
 
 The fork test deploys AgentJob on a Base fork, records a verdict in the live Jev decision log as Jev's recorder (only possible on a
-fork), and checks the USDC legs land: 10 USDC to the agent, 1 to the reseller, our fee to the vault. It also checks that Jev's V5
+fork), and checks the USDC legs land: 10 USDC to the agent, 1 to the reseller, our fee to Taifoon settlement. It also checks that Jev's V5
 adapter on Base anchors to that log and seats Jev's recorder.
 
 ### On the Taifoon devnet (chain 36927)

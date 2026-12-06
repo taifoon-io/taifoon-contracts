@@ -21,7 +21,7 @@ interface IERC20Job {
 ///             recorder, with at least the confidence the job asked for.
 ///         (c) `releaseOnProof` — or pays once the Taifoon verifier proves the job's order reached the `delivered:ok` state
 ///             under the superroot (a proof the coord API serves at /v1/protocol/:protocol/order/:key).
-///         The legs go out by `TaifoonCoord.distributionFor` (our fee to the vault, the seller's share, the reseller's
+///         The legs go out by `TaifoonCoord.distributionFor` (our fee to Taifoon settlement, the seller's share, the reseller's
 ///         markup). `refund` returns the escrow to the buyer after the deadline when neither condition arrived.
 contract AgentJob {
     struct Job {

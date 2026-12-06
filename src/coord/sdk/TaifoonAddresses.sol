@@ -63,7 +63,7 @@ library TaifoonAddresses {
         revert NotLive(chainId, "jevDecisionLog");
     }
 
-    /// @notice The Jev recorder: the key whose records in the decision log are Jev's (the same KMS address on every chain).
+    /// @notice The Jev recorder: the account whose records in the decision log are Jev's (the same address on every chain).
     address internal constant JEV_RECORDER = 0xe9F0E71e7Fc66864126C0aE5588a7858b25dE51D;
 
     function _name(Module m) private pure returns (string memory) {

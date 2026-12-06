@@ -31,7 +31,7 @@ adapter on Base anchors to that log and seats Jev's recorder.
 ```bash
 R=https://rpc.taifoon.dev
 FOUNDRY_EVM_VERSION=paris forge create src/coord/sdk/examples/AgentJob.sol:AgentJob --rpc-url $R --private-key <your devnet key> --broadcast \
-  --constructor-args <token> 0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b 49 18953 <decision log> <recorder> \
+  --constructor-args <token> <the Taifoon coordination account> 49 18953 <decision log> <recorder> \
   0xD00892925F085b366d82B8B577B1b303B7b1b3f9 $(cast keccak taifoon_coord)
 ```
 

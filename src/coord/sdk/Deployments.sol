@@ -16,9 +16,9 @@ library Deployments {
     address internal constant VERIFIER = 0xD00892925F085b366d82B8B577B1b303B7b1b3f9;
     /// TsulDonut — pipeline module `coord-settlement`.
     address internal constant TSUL_DONUT = 0xBB14351B345d8D518A605EDD0406723a88A18787;
-    /// The vault: the KMS signer of the coordination layer (attester of `taifoon_coord`, treasury of the channels).
+    /// The Taifoon coordination account (attester of `taifoon_coord`).
     address internal constant VAULT = 0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b;
-    /// The council Safe: owner of every module.
+    /// The Taifoon council account: owner of every module.
     address internal constant SAFE = 0x14C4274110F1c183Eec6095F3E6547790A258fae;
     /// TaifoonPaymentChannel — pipeline module `payment-channel`.
     address internal constant PAYMENT_CHANNEL = 0x78009091C0EE2fc3a259995A19425FC94a6988d1;

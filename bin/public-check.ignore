@@ -1,0 +1,3 @@
+addresses src/coord/sdk/Deployments.sol # the SDK constants an integrator compiles against (owner exception)
+addresses src/coord/sdk/TaifoonAddresses.sol # the SDK constants an integrator compiles against (owner exception)
+addresses test/fixtures/vectors/digests.json # recorded digest vectors, each digest pins the bytes it was made from
